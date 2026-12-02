@@ -33,4 +33,4 @@ Ayudo a empresas a trabajar mejor con tecnología: desarrollo sistemas web a med
 
 ### 📫 Contacto
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Luis%20Angelo%20Yataco-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/luis-angelo-yataco-171679376/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Luis%20Angelo%20Yataco-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/luis-angelo-yataco/)
